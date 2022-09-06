@@ -2,4 +2,4 @@ En la Capacitación 3 continuamos con estudiando y aplicando ROS en nuestro Duck
 
 Durante el desafío tuvimos que utilizar el código hecho en la capacitación anterior en donde creamos un nodo que se suscribía al tópico del Joystick con el fin de utilizar esta información que se obtiene al suscribirse para publicarla en el tópico de las ruedas, con esto la información del Joystick la transformamos en movimiento del robot mediante las ruedas. El código se puede ver [aquí](https://github.com/LuisCuevasM/bitacoras-2022/blob/main/codigo).
 
-Personalmente, este y el anterior desafío me han llamado la atención pero me han costado pues no me acuerdo mucho de programación, pero con la ayuda de los auxiliares y en conjunto con mi compañero pudimos completar el desafío a tiempo y realizar el test de manejo de Duckietown 
+Personalmente, este y el anterior desafío me han llamado la atención pero me han costado pues no me acuerdo mucho de programación, pero con la ayuda de los auxiliares y en conjunto con mi compañero pudimos completar el desafío a tiempo y realizar el test de manejo de Duckietown. 
