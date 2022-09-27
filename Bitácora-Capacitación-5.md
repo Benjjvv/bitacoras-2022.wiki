@@ -1,1 +1,2 @@
-a
+En la Capacitación 5, estudiamos la Visión 3D de la cámara del Duckiebot. Sin embargo, con mi grupo tuvimos dificultades técnicas con el pc del laboratorio, y sumando esto a que nosotros no habíamos terminado el desafío 4 por lo que durante la capacitación no pudimos ni siquiera empezar el desafío correspondiente.
+Por otro lado, creo que la clase se enfoco de buena manera, fue directo a explicarnos como funcionan los vectores y la relación que necesitamos del Teorema de Tales para poder realizar el desafío 5.
