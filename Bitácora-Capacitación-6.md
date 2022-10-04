@@ -1,6 +1,6 @@
 En esta Capacitación estudiamos la autonomía en vehículos autónomos para luego implementarlo a nuestro Duckiebot.
 
-Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grupo no habíamos finalizado, 
+Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grupo no habíamos finalizado, los cuales tenían como objetivo identificar a un pato y poder calcular a que distancia esta.
  
 
 ````
