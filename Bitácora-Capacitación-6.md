@@ -33,7 +33,10 @@ Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grup
 				distancia.z = z
 			else:
 				None
-![IMG_2251](https://user-images.githubusercontent.com/111934592/193732673-2847451c-f611-4e4b-8d34-193d54d8ded8.jpg)
+````
+
+![IMG_2251](https://user-images.githubusercontent.com/111934592/193732726-f41459af-c747-41b6-b2e9-473a810b544b.jpg)
+
 
 
 
