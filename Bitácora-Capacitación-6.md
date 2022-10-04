@@ -35,7 +35,7 @@ Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grup
 				None
 ````
 
-![IMG_2251](https://user-images.githubusercontent.com/111934592/193732726-f41459af-c747-41b6-b2e9-473a810b544b.jpg)
+![IMG_2251](https://user-images.githubusercontent.com/111934592/193732726-f41459af-c747-41b6-b2e9-473a810b544b.jpg){width=40px height=400px}
 
 
 
