@@ -9,8 +9,7 @@ Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grup
 		lower_limit = np.array([60, 100, 100])
 		upper_limit =np.array( [100, 255, 255])
 		mask = cv2.inRange(image_out, lower_limit, upper_limit)
-
-		img_out = cv2.bitwise_and(image, image, mask=mask)
+                img_out = cv2.bitwise_and(image, image, mask=mask)
 
 		
 		
