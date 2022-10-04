@@ -1,6 +1,6 @@
 En esta Capacitación estudiamos la autonomía en vehículos autónomos para luego implementarlo a nuestro Duckiebot.
 
-Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grupo no habíamos finalizado, los cuales tenían como objetivo identificar a un pato y poder calcular a que distancia esta.
+Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grupo no habíamos finalizado, los cuales tenían como objetivo identificar a un pato y poder calcular a que distancia esta. En el siguiente código, están resueltos estos dos desafíos en donde se recibe una imagen, se encuadra con  
  
 
 ````
@@ -11,15 +11,7 @@ Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grup
 		lower_limit = np.array([60, 100, 100])
 		upper_limit =np.array( [100, 255, 255])
 		mask = cv2.inRange(image_out, lower_limit, upper_limit)
-
-		img_out = cv2.bitwise_and(image, image, mask=mask)
-
-		
-		
-		#def procesar_img(self, img):
-		# Cambiar espacio de color
-
-		# Filtrar rango util
+		img_out = cv2.bitwise_and(image, image, mask=mask
 
 		# Aplicar mascara
 		kernel = np.ones((5,5), np.uint8)
@@ -41,4 +33,7 @@ Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grup
 				distancia.z = z
 			else:
 				None
-````
+![IMG_2251](https://user-images.githubusercontent.com/111934592/193732673-2847451c-f611-4e4b-8d34-193d54d8ded8.jpg)
+
+
+
