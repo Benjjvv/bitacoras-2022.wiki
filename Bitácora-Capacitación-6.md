@@ -2,13 +2,25 @@ En esta Capacitación estudiamos la autonomía en vehículos autónomos para lue
 
 Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grupo no habíamos finalizado, 
 
-`	       #def procesar_img(self, msg):
+`	      
+
+
+
+
+
+
+
+
+
+
+ #def procesar_img(self, msg):
 		bridge = CvBridge()
 		image = bridge.imgmsg_to_cv2(msg, "bgr8") 
 		image_out = cv2.cvtColor(image, cv2.COLOR_RGB2HSV)
 		lower_limit = np.array([60, 100, 100])
 		upper_limit =np.array( [100, 255, 255])
 		mask = cv2.inRange(image_out, lower_limit, upper_limit)
+              
                 img_out = cv2.bitwise_and(image, image, mask=mask)
 
 		
