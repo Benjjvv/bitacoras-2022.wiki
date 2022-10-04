@@ -1,6 +1,6 @@
 En esta Capacitación estudiamos la autonomía en vehículos autónomos para luego implementarlo a nuestro Duckiebot.
 
-Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grupo no habíamos finalizado, los cuales tenían como objetivo identificar a un pato y poder calcular a que distancia esta. En el siguiente código, están resueltos estos dos desafíos en donde se recibe una imagen, se encuadra con  
+Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grupo no habíamos finalizado, los cuales tenían como objetivo identificar a un pato y poder calcular a que distancia esta. Como se puede ver en el siguiente código (en donde se le aplican distintas funciones para que detecte el color amarillo, lo identifique como un pato, le aplique un recuadro y calcule la distancia que está del pato): 
  
 
 ````
@@ -34,10 +34,10 @@ Antes de empezar con el desafío 6, terminamos el desafío 4 y 5 que con mi grup
 			else:
 				None
 ````
-
+En la siguiente imagen se puede ver como la cámara detecta al pato:
 ![IMG_2251 (1)](https://user-images.githubusercontent.com/111934592/193733248-8319149f-2df1-40a3-bae7-09b043a9a7fa.jpg)
-
-
+(ayuda no se porque queda tan grande la imagen jsjss :c )
+Luego, podemos calcular la distancia con el if del código mediante el Teorema de Tales para finalmente unir toda esta información en lo que seria el desafío 6 implementando así un sistema autónomo en el Duckiebot que detecte a un pato cerca y el vehículo se detenga completamente.
 
 
 
